@@ -1,0 +1,9 @@
+include README.md
+include requirements.txt
+include setup.py
+include pyproject.toml
+include MANIFEST.in
+
+recursive-include tool_selector *.py
+recursive-include tool_selector *.json
+recursive-include tool_selector *.md

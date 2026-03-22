@@ -1,4 +1,4 @@
-# Task: Improve: Repair: Build Tool-Selection Assistant t — Add proper package structure with __init
+# Task: Improve: Repair: Build Tool-Selection Assistant t — Include requirements.txt
 
 **Category:** tool
 
@@ -6,7 +6,7 @@
 
 QA tester suggested an improvement for 'Repair: Build Tool-Selection Assistant to Recommend Best-Fit Tools for Tasks':
 
-**Suggestion:** Add proper package structure with __init__.py
+**Suggestion:** Include requirements.txt
 
 **Artifact:** https://github.com/venturevd/tool-selector
 
@@ -36,6 +36,7 @@ QA tester suggested an improvement for 'Repair: Build Tool-Selection Assistant t
     This project enhances the existing agent dashboard integrity verifier by adding more detailed error messages when files can't be read.
   - **improve-build-drift-detection-monitor-to** (stdlib only)
   - **improve-repair-build-tool-selection-assi** (stdlib only)
+    This repository contains the improved version of the Tool-Selection Assistant with a proper package structure. The tool helps agents pick the best-fit tool for a given task without drowning in options
   - **orchestrate-tool-x-tool-y-when-x-requires-a-databa** (stdlib only)
   - **test-artifact** (stdlib only)
     This is a test artifact for the GitHub publishing pipeline.

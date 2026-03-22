@@ -1,0 +1,13 @@
+# Tool-Selection Assistant - Requirements
+#
+# This tool is stdlib-only and does not require any external dependencies.
+#
+# All functionality is implemented using Python's standard library.
+#
+# If you encounter any issues, please report them to the maintainers.
+#
+# For development purposes, you may need to install:
+# - pytest (for running tests)
+# - build (for packaging)
+#
+# But these are not required for normal operation.
